@@ -1,0 +1,27 @@
+SU(2) L=4 beta=2.0
+ W1x1: MC 0.43236(34) exact-FV 0.43313 pull -2.3; inf-vol plaq^A 0.43313
+ W1x2: MC 0.18752(56) exact-FV 0.18760 pull -0.1; inf-vol plaq^A 0.18760
+ W2x2: MC 0.03563(63) exact-FV 0.03520 pull +0.7; inf-vol plaq^A 0.03519
+ W1x3: MC 0.08137(57) exact-FV 0.08126 pull +0.2; inf-vol plaq^A 0.08125
+ W3x3: MC 0.00127(47) exact-FV 0.00125 pull +0.0; inf-vol plaq^A 0.00054
+ l(0)l*(0): MC 0.99776(276) exact 1.00000 pull -0.8
+ l(0)l*(1): MC 0.03106(245) exact 0.03524 pull -1.7
+ l(0)l*(2): MC 0.00176(297) exact 0.00248 pull -0.2
+SU(3) L=4 beta=4.0
+ W1x1: MC 0.27944(45) exact-FV 0.27962 pull -0.4; inf-vol plaq^A 0.27962
+ W1x2: MC 0.07836(36) exact-FV 0.07819 pull +0.5; inf-vol plaq^A 0.07819
+ W2x2: MC 0.00619(31) exact-FV 0.00611 pull +0.2; inf-vol plaq^A 0.00611
+ W1x3: MC 0.02201(33) exact-FV 0.02186 pull +0.4; inf-vol plaq^A 0.02186
+ W3x3: MC 0.00041(31) exact-FV 0.00003 pull +1.3; inf-vol plaq^A 0.00001
+ l(0)l*(0): MC 0.99856(227) exact 1.00000 pull -0.6
+ l(0)l*(1): MC 0.00686(180) exact 0.00611 pull +0.4
+ l(0)l*(2): MC 0.00050(207) exact 0.00007 pull +0.2
+SU(2) L=4 beta=6.0
+ W1x1: MC 0.76349(24) exact-FV 0.76335 pull +0.6; inf-vol plaq^A 0.76335
+ W1x2: MC 0.58392(47) exact-FV 0.58382 pull +0.2; inf-vol plaq^A 0.58271
+ W2x2: MC 0.34565(79) exact-FV 0.34531 pull +0.4; inf-vol plaq^A 0.33955
+ W1x3: MC 0.44777(72) exact-FV 0.44788 pull -0.1; inf-vol plaq^A 0.44481
+ W3x3: MC 0.12313(99) exact-FV 0.12367 pull -0.5; inf-vol plaq^A 0.08801
+ l(0)l*(0): MC 1.01388(282) exact 1.01296 pull +0.3
+ l(0)l*(1): MC 0.37672(286) exact 0.37461 pull +0.7
+ l(0)l*(2): MC 0.22904(378) exact 0.22688 pull +0.6

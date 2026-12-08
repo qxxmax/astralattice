@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astralattice"
+version = "1.0.0"
+description = "ASTRA: action-based stochastic transport for lattice field theory"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0", "numpy", "scipy"]
+
+[project.optional-dependencies]
+notebooks = ["jupyter", "matplotlib"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["astralattice"]
